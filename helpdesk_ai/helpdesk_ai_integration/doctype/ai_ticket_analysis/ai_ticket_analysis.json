@@ -1,0 +1,216 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:AI-ANALYSIS-{ticket}-{#####}",
+ "creation": "2025-01-15 10:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ticket",
+  "analyzed_at",
+  "model_used",
+  "processing_time_ms",
+  "classification_section",
+  "predicted_category",
+  "predicted_subcategory",
+  "classification_confidence",
+  "column_break_1",
+  "predicted_priority",
+  "urgency_score",
+  "sentiment",
+  "sentiment_intensity",
+  "analysis_details_section",
+  "key_indicators",
+  "business_impact",
+  "recommended_response_time",
+  "escalation_recommended",
+  "extracted_data_section",
+  "extracted_customer_info",
+  "extracted_issue_data",
+  "products_mentioned",
+  "error_messages",
+  "reasoning_section",
+  "classification_reasoning",
+  "priority_reasoning"
+ ],
+ "fields": [
+  {
+   "fieldname": "ticket",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ticket",
+   "options": "HD Ticket",
+   "reqd": 1
+  },
+  {
+   "default": "now",
+   "fieldname": "analyzed_at",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Analyzed At"
+  },
+  {
+   "fieldname": "model_used",
+   "fieldtype": "Data",
+   "label": "Model Used"
+  },
+  {
+   "fieldname": "processing_time_ms",
+   "fieldtype": "Int",
+   "label": "Processing Time (ms)"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "classification_section",
+   "fieldtype": "Section Break",
+   "label": "Classification"
+  },
+  {
+   "fieldname": "predicted_category",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Predicted Category"
+  },
+  {
+   "fieldname": "predicted_subcategory",
+   "fieldtype": "Data",
+   "label": "Predicted Subcategory"
+  },
+  {
+   "fieldname": "classification_confidence",
+   "fieldtype": "Percent",
+   "label": "Classification Confidence"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "predicted_priority",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Predicted Priority",
+   "options": "Low\nMedium\nHigh\nCritical"
+  },
+  {
+   "fieldname": "urgency_score",
+   "fieldtype": "Float",
+   "label": "Urgency Score (1-10)"
+  },
+  {
+   "fieldname": "sentiment",
+   "fieldtype": "Select",
+   "label": "Sentiment",
+   "options": "Positive\nNeutral\nNegative\nVery Negative"
+  },
+  {
+   "fieldname": "sentiment_intensity",
+   "fieldtype": "Float",
+   "label": "Sentiment Intensity (1-10)"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "analysis_details_section",
+   "fieldtype": "Section Break",
+   "label": "Analysis Details"
+  },
+  {
+   "fieldname": "key_indicators",
+   "fieldtype": "Long Text",
+   "label": "Key Indicators"
+  },
+  {
+   "fieldname": "business_impact",
+   "fieldtype": "Long Text",
+   "label": "Business Impact"
+  },
+  {
+   "fieldname": "recommended_response_time",
+   "fieldtype": "Data",
+   "label": "Recommended Response Time"
+  },
+  {
+   "default": "0",
+   "fieldname": "escalation_recommended",
+   "fieldtype": "Check",
+   "label": "Escalation Recommended"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "extracted_data_section",
+   "fieldtype": "Section Break",
+   "label": "Extracted Data"
+  },
+  {
+   "fieldname": "extracted_customer_info",
+   "fieldtype": "Long Text",
+   "label": "Extracted Customer Info"
+  },
+  {
+   "fieldname": "extracted_issue_data",
+   "fieldtype": "Long Text",
+   "label": "Extracted Issue Data"
+  },
+  {
+   "fieldname": "products_mentioned",
+   "fieldtype": "Long Text",
+   "label": "Products Mentioned"
+  },
+  {
+   "fieldname": "error_messages",
+   "fieldtype": "Long Text",
+   "label": "Error Messages"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "reasoning_section",
+   "fieldtype": "Section Break",
+   "label": "AI Reasoning"
+  },
+  {
+   "fieldname": "classification_reasoning",
+   "fieldtype": "Text Editor",
+   "label": "Classification Reasoning"
+  },
+  {
+   "fieldname": "priority_reasoning",
+   "fieldtype": "Text Editor",
+   "label": "Priority Reasoning"
+  }
+ ],
+ "links": [],
+ "modified": "2025-01-15 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Helpdesk AI Integration",
+ "name": "AI Ticket Analysis",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Support Team",
+   "share": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

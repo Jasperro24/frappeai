@@ -1,0 +1,157 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:AI-RESPONSE-{ticket}-{#####}",
+ "creation": "2025-01-15 10:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "ticket",
+  "generated_at",
+  "model_used",
+  "column_break_1",
+  "status",
+  "selected_response_type",
+  "quick_response_section",
+  "quick_response",
+  "standard_response_section",
+  "standard_response",
+  "comprehensive_response_section",
+  "comprehensive_response",
+  "metadata_section",
+  "context_used",
+  "knowledge_base_articles",
+  "processing_time_ms"
+ ],
+ "fields": [
+  {
+   "fieldname": "ticket",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Ticket",
+   "options": "HD Ticket",
+   "reqd": 1
+  },
+  {
+   "default": "now",
+   "fieldname": "generated_at",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Generated At"
+  },
+  {
+   "fieldname": "model_used",
+   "fieldtype": "Data",
+   "label": "Model Used"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Pending",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Pending\nUsed\nIgnored"
+  },
+  {
+   "fieldname": "selected_response_type",
+   "fieldtype": "Select",
+   "label": "Selected Response Type",
+   "options": "\nQuick\nStandard\nComprehensive\nCustom"
+  },
+  {
+   "collapsible": 0,
+   "fieldname": "quick_response_section",
+   "fieldtype": "Section Break",
+   "label": "Quick Response (2-3 sentences)"
+  },
+  {
+   "fieldname": "quick_response",
+   "fieldtype": "Text Editor",
+   "label": "Quick Response"
+  },
+  {
+   "collapsible": 0,
+   "fieldname": "standard_response_section",
+   "fieldtype": "Section Break",
+   "label": "Standard Response (1 paragraph)"
+  },
+  {
+   "fieldname": "standard_response",
+   "fieldtype": "Text Editor",
+   "label": "Standard Response"
+  },
+  {
+   "collapsible": 0,
+   "fieldname": "comprehensive_response_section",
+   "fieldtype": "Section Break",
+   "label": "Comprehensive Response (2-3 paragraphs)"
+  },
+  {
+   "fieldname": "comprehensive_response",
+   "fieldtype": "Text Editor",
+   "label": "Comprehensive Response"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "metadata_section",
+   "fieldtype": "Section Break",
+   "label": "Metadata"
+  },
+  {
+   "fieldname": "context_used",
+   "fieldtype": "Long Text",
+   "label": "Context Used"
+  },
+  {
+   "fieldname": "knowledge_base_articles",
+   "fieldtype": "Long Text",
+   "label": "Knowledge Base Articles Referenced"
+  },
+  {
+   "fieldname": "processing_time_ms",
+   "fieldtype": "Int",
+   "label": "Processing Time (ms)"
+  }
+ ],
+ "links": [],
+ "modified": "2025-01-15 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Helpdesk AI Integration",
+ "name": "AI Response Suggestion",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Support Team",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

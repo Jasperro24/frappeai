@@ -1,0 +1,205 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-01-15 10:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "api_configuration_section",
+  "anthropic_api_key",
+  "default_model",
+  "fallback_model",
+  "column_break_1",
+  "enable_ai_processing",
+  "enable_auto_categorization",
+  "enable_auto_priority",
+  "enable_response_generation",
+  "section_break_2",
+  "classification_model",
+  "priority_analysis_model",
+  "response_generation_model",
+  "cost_and_budget_section",
+  "monthly_budget",
+  "budget_alert_threshold",
+  "column_break_2",
+  "current_month_cost",
+  "last_reset_date",
+  "rate_limiting_section",
+  "requests_per_minute",
+  "max_retries",
+  "column_break_3",
+  "retry_base_delay",
+  "timeout_seconds"
+ ],
+ "fields": [
+  {
+   "fieldname": "api_configuration_section",
+   "fieldtype": "Section Break",
+   "label": "API Configuration"
+  },
+  {
+   "fieldname": "anthropic_api_key",
+   "fieldtype": "Password",
+   "label": "Anthropic API Key",
+   "description": "Your Anthropic API key for Claude access"
+  },
+  {
+   "default": "claude-3-5-haiku-20241022",
+   "fieldname": "default_model",
+   "fieldtype": "Select",
+   "label": "Default Model",
+   "options": "claude-3-5-haiku-20241022\nclaud-3-5-sonnet-20241022\nclaude-3-opus-20240229"
+  },
+  {
+   "default": "claude-3-5-haiku-20241022",
+   "fieldname": "fallback_model",
+   "fieldtype": "Select",
+   "label": "Fallback Model",
+   "options": "claude-3-5-haiku-20241022\nclaud-3-5-sonnet-20241022"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_ai_processing",
+   "fieldtype": "Check",
+   "label": "Enable AI Processing"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_auto_categorization",
+   "fieldtype": "Check",
+   "label": "Enable Auto Categorization"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_auto_priority",
+   "fieldtype": "Check",
+   "label": "Enable Auto Priority Assignment"
+  },
+  {
+   "default": "1",
+   "fieldname": "enable_response_generation",
+   "fieldtype": "Check",
+   "label": "Enable Response Generation"
+  },
+  {
+   "fieldname": "section_break_2",
+   "fieldtype": "Section Break",
+   "label": "Model Selection by Task"
+  },
+  {
+   "default": "claude-3-5-haiku-20241022",
+   "fieldname": "classification_model",
+   "fieldtype": "Select",
+   "label": "Classification Model",
+   "options": "claude-3-5-haiku-20241022\nclaud-3-5-sonnet-20241022"
+  },
+  {
+   "default": "claude-3-5-haiku-20241022",
+   "fieldname": "priority_analysis_model",
+   "fieldtype": "Select",
+   "label": "Priority Analysis Model",
+   "options": "claude-3-5-haiku-20241022\nclaud-3-5-sonnet-20241022"
+  },
+  {
+   "default": "claud-3-5-sonnet-20241022",
+   "fieldname": "response_generation_model",
+   "fieldtype": "Select",
+   "label": "Response Generation Model",
+   "options": "claude-3-5-haiku-20241022\nclaud-3-5-sonnet-20241022"
+  },
+  {
+   "fieldname": "cost_and_budget_section",
+   "fieldtype": "Section Break",
+   "label": "Cost and Budget"
+  },
+  {
+   "default": "100",
+   "fieldname": "monthly_budget",
+   "fieldtype": "Currency",
+   "label": "Monthly Budget (USD)"
+  },
+  {
+   "default": "90",
+   "fieldname": "budget_alert_threshold",
+   "fieldtype": "Percent",
+   "label": "Budget Alert Threshold"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "current_month_cost",
+   "fieldtype": "Currency",
+   "label": "Current Month Cost",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_reset_date",
+   "fieldtype": "Date",
+   "label": "Last Reset Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "rate_limiting_section",
+   "fieldtype": "Section Break",
+   "label": "Rate Limiting"
+  },
+  {
+   "default": "50",
+   "fieldname": "requests_per_minute",
+   "fieldtype": "Int",
+   "label": "Requests Per Minute"
+  },
+  {
+   "default": "3",
+   "fieldname": "max_retries",
+   "fieldtype": "Int",
+   "label": "Max Retries"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "1",
+   "fieldname": "retry_base_delay",
+   "fieldtype": "Int",
+   "label": "Retry Base Delay (seconds)"
+  },
+  {
+   "default": "300",
+   "fieldname": "timeout_seconds",
+   "fieldtype": "Int",
+   "label": "Timeout (seconds)"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-01-15 10:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Helpdesk AI Integration",
+ "name": "AI Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
